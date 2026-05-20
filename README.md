@@ -108,3 +108,5 @@ All server settings are stored per guild in `data/config.json`. V2 starts with a
 }
 ```
 "# discordbot" 
+"# discord" 
+"# discord" 
